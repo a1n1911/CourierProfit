@@ -2,6 +2,14 @@
 
 `WB Courier Profit` - iOS-приложение для курьеров, которое помогает находить и принимать наиболее выгодные заказы по заданным фильтрам.
 
+## Скриншоты
+
+<img width="300" height="700" alt="IMG_2084" src="https://github.com/user-attachments/assets/0772d9a5-78f8-4bd8-9fa9-5988632c7d0f" />
+<img width="300" height="700" alt="IMG_2082" src="https://github.com/user-attachments/assets/af9dcf3b-24be-4197-8f52-ce5fbd5df116" />
+<img width="300" height="700" alt="IMG_2083" src="https://github.com/user-attachments/assets/5d20f555-f764-4529-badd-6f9107826d40" />
+<img width="300" height="700" alt="IMG_2081" src="https://github.com/user-attachments/assets/6ab69f7e-b2ce-4edb-aba4-3df5e8749260" />
+
+
 ## Для чего нужен проект
 
 Приложение автоматизирует рутинные действия курьера:
