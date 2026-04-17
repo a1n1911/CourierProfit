@@ -1,0 +1,21 @@
+.DS_Store
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+
+# Build artifacts
+build/
+DerivedData/
+.build/
+.derivedData/
+.derivedDataLocal/
+.xcode-derived-data/
+
+# Swift Package Manager
+.swiftpm/
+Packages/
+Package.resolved
+
+# Local captured API responses
+accepted-tasks-response-*.json
